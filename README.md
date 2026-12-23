@@ -11,13 +11,11 @@ I architect, build, and scale multi-sided marketplaces, B2B SaaS platforms, escr
 
 ### 🚀 Live Ventures & Production Platforms
 
-| Venture | Category | Live Link(s) |
-| :--- | :--- | :--- |
-| **NGN Property** | PropTech Marketplace | [Live Platform](https://ngnproperty.com.ng) · [Investor Portal](https://invest.ngnproperty.com.ng) |
-| **TrustWash** | B2B Laundry SaaS | [Main SaaS App](https://www.trustwash.com.ng) · [Partners Portal](https://partners.trustwash.com.ng) · [Investor Portal](https://invest.trustwash.com.ng) |
-| **SabiDrop** | P2P & Cross-Border Logistics | [Live Platform](https://www.sabidrop.com.ng) |
-| **SnailPulse** | AgriTech Supply Chain | [Live Platform](https://www.snailpulse.com.ng) |
-| **Empowerment Portal** | Community & Empowerment | [Live Portal](https://www.empowerment-portal.com.ng) |
+* **NGN Property** (*PropTech Marketplace*) — [Live Platform](https://ngnproperty.com.ng) · [Investor Portal](https://invest.ngnproperty.com.ng)
+* **TrustWash** (*B2B Laundry SaaS*) — [Main SaaS App](https://www.trustwash.com.ng) · [Partners Portal](https://partners.trustwash.com.ng) · [Investor Portal](https://invest.trustwash.com.ng)
+* **SabiDrop** (*P2P & Cross-Border Logistics*) — [Live Platform](https://www.sabidrop.com.ng)
+* **SnailPulse** (*AgriTech Supply Chain*) — [Live Platform](https://www.snailpulse.com.ng)
+* **Empowerment Portal** (*Community & Empowerment*) — [Live Portal](https://www.empowerment-portal.com.ng)
 
 ---
 
