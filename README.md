@@ -15,7 +15,7 @@ I architect, build, and scale multi-sided marketplaces, B2B SaaS platforms, escr
 * **TrustWash** (*B2B Laundry SaaS*) — [Main SaaS App](https://www.trustwash.com.ng) · [Partners Portal](https://partners.trustwash.com.ng) · [Investor Portal](https://invest.trustwash.com.ng)
 * **SabiDrop** (*P2P & Cross-Border Logistics*) — [Live Platform](https://www.sabidrop.com.ng)
 * **SnailPulse** (*AgriTech Supply Chain*) — [Live Platform](https://www.snailpulse.com.ng)
-* **Solar 2040** (*CleanTech & Solar Financing Marketplace*) — [Live Platform](https://solar.empowerment-portal.com.ng)
+* **Solar 2040** (*CleanTech & Solar Financing Marketplace*) — [Live Platform](https://solar2040.empowerment-portal.com.ng)
 
 ---
 
